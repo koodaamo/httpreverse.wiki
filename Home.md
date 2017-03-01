@@ -1,3 +1,3 @@
-Welcome to the httpreverse wiki!
+Welcome to the HTTPReverse wiki!
 
-* [[Link Text|Extensions]]
+* [[HTTPReverse extensions|Extensions]]

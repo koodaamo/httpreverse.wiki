@@ -10,6 +10,7 @@ Preprocessing refers to autogenerating a larger API specification by embedding J
 
 ### Parametrizing the request
 
+* [[Parametrization]]
 
 ## Extensions
 

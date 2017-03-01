@@ -26,7 +26,7 @@ operations:
       address: {"street": "Yellow brick road", "city": "Oz"} 
 ```
 
-Parameters could then be marshaled thus:
+Assuming the API spec has been loaded into `api`, parameters could then be marshaled thus:
 
 ```python
 >>> marshal_request_params(api["operations"]["test"], api["defaults"]):

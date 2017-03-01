@@ -22,3 +22,7 @@ To indicate the desired output (JSON/XML), `type` and `value` are specified for 
           params:
             address: {"street": "Yellow brick road", "city": "Oz"} 
 
+
+Parameters could then be marshaled thus:
+
+    >>> marshal_request_params(opspec, defaults):

@@ -26,6 +26,8 @@ operations:
       address: {"street": "Yellow brick road", "city": "Oz"} 
 ```
 
+As can be seen, the default can be specified separately for request parameters and body parameters.
+
 Assuming the API spec has been loaded into `api`, parameters could then be marshaled thus:
 
 ```python

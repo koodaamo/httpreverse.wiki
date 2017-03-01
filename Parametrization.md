@@ -1,14 +1,14 @@
 The API definitions can be parametrized for convenient run-time use. The parametrization function accepts an optional context argument that is simply a dictionary that is used to assign values to all the named parameters found in the operations. Parameters are prefixed with the dollar sign ('$'). So it would be possible to also specify a single dynamically invoked operation for listing the rooms:
 
 ```yaml
-    operations:
-      list-rooms:
-        label: List room reservations
-        description: List reserved rooms
-        template: roomapi
-        request:
-          params:
-            size: $size
+operations:
+  list-rooms:
+    label: List room reservations
+    description: List reserved rooms
+    template: roomapi
+    request:
+      params:
+        size: $size
 ```
 
 By passing either `{"size":"single"}` or `{"size": "double"}` as context, room size values would then be assigned:

@@ -11,4 +11,4 @@ Welcome to the HTTPReverse wiki!
 
 ## Extensions
 
-There is a separate page that lists [[all the HTTPReverse extensions|Extensions]].
+* [[list of HTTPReverse extensions|Extensions]].

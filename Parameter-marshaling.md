@@ -12,7 +12,7 @@ operations:
           type: json
 ```
 
- Or, a default must be given, in which case the `type` and `value` can be omitted. Such a case with default is specified thus:
+Alternatively, a default can be given, in which case the `type` and `value` can be omitted. Such an alternative version of the above would be:
 
 ```yaml
 defaults:

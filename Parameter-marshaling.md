@@ -14,16 +14,17 @@ operations:
 
  Or, a default must be given, in which case the `type` and `value` can be omitted. Such a case with default is specified thus:
 
-    defaults:
-      structured_param_type: json
-      structured_body_type: json
+```yaml
+defaults:
+  structured_param_type: json
+  structured_body_type: json
 
-    operations:
-      test:
-        request:
-          params:
-            address: {"street": "Yellow brick road", "city": "Oz"} 
-
+operations:
+  test:
+    request:
+      params:
+      address: {"street": "Yellow brick road", "city": "Oz"} 
+```
 
 Parameters could then be marshaled thus:
 

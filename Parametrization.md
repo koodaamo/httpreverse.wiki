@@ -35,4 +35,4 @@ The context would then have to include both the room size and occupants, ie. `{"
 
 Consult the YAML documentation for more on what kind of data structures are possible to express. Note that for structured data types such as mappings, you need to indicate what they are marshaled to.
 
-Please see the docs on [structured parameter marshaling]() for details.
+Please see the docs on [[structured parameter marshaling|Structured-parameter-marshaling]] for details.

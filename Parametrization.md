@@ -25,9 +25,9 @@ operations:
   add-reservation:
     label: Add reservation
     description: Add a room reservation
-      template: roomapi
-      request:
-        method: POST
+    template: roomapi
+    request:
+      method: POST
       body: {"size": $roomsize, "customers": $customers}
 ```
 The context would then have to include both the room size and occupants, ie. `{"roomsize":"double", "customers":["John Doe", "Jane Doe"]}`.

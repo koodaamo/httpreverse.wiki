@@ -4,3 +4,4 @@ A list of known extensions is provided here:
 
 * [[Repeat operation extension|Repeat extension]]
 * [[Composite operation extension|Composite extension]]
+* [[Required parameters extension|Required extension]]

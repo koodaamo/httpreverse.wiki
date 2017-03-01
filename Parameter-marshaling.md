@@ -4,23 +4,21 @@ To indicate the desired output (JSON/XML), `type` and `value` are specified for 
 
     operations:
       test:
-        label: test operation
-        description: this is a test operation
         request:
-        params:
-        address:
-          value: {"street": "Yellow brick road", "city": "Oz"} 
-          type: json
+          params:
+            address:
+              value: {"street": "Yellow brick road", "city": "Oz"} 
+              type: json
 
- Or, a default must be given, in which case the `type` and `value` can be omitted. The default is specified thus:
+ Or, a default must be given, in which case the `type` and `value` can be omitted. Such a case with default is specified thus:
 
     defaults:
       structured_param_type: json
       structured_body_type: json
 
-    params:
-      address:
-        value: {"street": "Yellow brick road", "city": "Oz"} 
-        type: json
+    operations:
+      test:
+        request:
+          params:
+            address: {"street": "Yellow brick road", "city": "Oz"} 
 
-In other words, the above YAML snippet would specify that whenever a structured parameter or body value is encountered (such as a container or mapping), it will be marshalled to json.

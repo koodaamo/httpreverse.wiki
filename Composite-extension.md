@@ -3,16 +3,16 @@
 A composite is expressed simply as:
 
     composite:
-      label: search_and_destroy
+      label: search_and_delete
       description: search for records and delete them
-      manager: ballistics.ICBM:manager
+      manager: mypkg.mymodule:callable
       operations:
         - search:
           request:
             params:
               property: name
-              value: badguy
-        - destroy:
+              value: deleteme
+        - delete:
           request:
             params:
               name: $previous

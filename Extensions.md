@@ -2,4 +2,4 @@ HTTPReverse specification is extendable: arbitrary elements can be added to them
 
 A list of known extensions is provided here:
 
-* [[Repeat operation|Repeat]]
+* [[Repeat operation extension|Repeat extension]]

@@ -2,6 +2,7 @@ In addition to values of simple types such as strings and numbers, also structur
 
 To indicate the desired output (JSON/XML), `type` and `value` are specified for a structured parameter or body:
 
+```yaml
     operations:
       test:
         request:
@@ -9,6 +10,7 @@ To indicate the desired output (JSON/XML), `type` and `value` are specified for 
             address:
               value: {"street": "Yellow brick road", "city": "Oz"} 
               type: json
+```
 
  Or, a default must be given, in which case the `type` and `value` can be omitted. Such a case with default is specified thus:
 

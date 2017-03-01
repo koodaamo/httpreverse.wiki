@@ -2,21 +2,20 @@
 
 A composite is expressed simply as:
 
-	composite:
-	  	label: search_and_destroy
-		description: search for records and delete them
-		manager: ballistics.ICBM:manager
-		operations:
-			- search:
-				request:
-					params:
-						property: name
-						value: badguy
-			- destroy:
-				request:
-					params:
-						name: $previous
-
+  composite:
+    label: search_and_destroy
+    description: search for records and delete them
+    manager: ballistics.ICBM:manager
+    operations:
+      - search:
+        request:
+          params:
+            property: name
+            value: badguy
+      - destroy:
+        request:
+          params:
+            name: $previous
 
 So the composite simply defines regular API operations, plus regular label and description, and a new `manager` (a reference to a Python callable). 
 

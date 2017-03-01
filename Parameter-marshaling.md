@@ -23,7 +23,7 @@ operations:
   test:
     request:
       params:
-      address: {"street": "Yellow brick road", "city": "Oz"} 
+        address: {"street": "Yellow brick road", "city": "Oz"} 
 ```
 
 As can be seen, the default can be specified separately for request parameters and body parameters.

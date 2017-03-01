@@ -1,3 +1,14 @@
 Welcome to the HTTPReverse wiki!
 
-* [[HTTPReverse extensions|Extensions]]
+## Preprocessing an API specification
+
+## Building operation specifications
+
+### Applying operation templates
+
+### Parametrizing the request
+
+
+## Extensions
+
+There is a separate page that lists [[all the HTTPReverse extensions|Extensions]].

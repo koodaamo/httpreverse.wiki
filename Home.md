@@ -2,6 +2,8 @@ Welcome to the HTTPReverse wiki!
 
 ## Preprocessing an API specification
 
+Preprocessing refers to autogenerating a larger API specification by embedding Jinja template directives within the API specification.
+
 ## Building operation specifications
 
 ### Applying operation templates
@@ -11,4 +13,4 @@ Welcome to the HTTPReverse wiki!
 
 ## Extensions
 
-* [[list of HTTPReverse extensions|Extensions]].
+* [[list of HTTPReverse extensions|Extensions]]

@@ -33,6 +33,6 @@ More complex parametrizations are possible using the same simple mechanism:
 
 The context would then have to include both the room size and occupants, ie. `{"roomsize":"double", "customers":["John Doe", "Jane Doe"]}`.
 
-Consult the YAML documentation for more on what kind of data structures are possible to express. Note that for structured data types such as mappings, you need to indicate what they are marshaled to.
+Consult the YAML documentation for more on what kind of data structures are possible to express. 
 
-Please see the [[docs on structured parameter marshaling|Structured-parameter-marshaling]] for details.
+Note that for structured data types such as mappings, you need to indicate what they should be marshaled to. Please see the [[docs on structured parameter marshaling|Structured-parameter-marshaling]] for details.

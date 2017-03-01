@@ -26,5 +26,5 @@ To indicate the desired output (JSON/XML), `type` and `value` are specified for 
 Parameters could then be marshaled thus:
 
 ```python
-    >>> marshal_request_params(opspec, defaults):
+>>> marshal_request_params(opspec, defaults):
 ```

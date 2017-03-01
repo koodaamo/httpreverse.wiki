@@ -33,11 +33,6 @@ More complex parametrizations are possible using the same simple mechanism:
 
 The context would then have to include both the room size and occupants, ie. `{"roomsize":"double", "customers":["John Doe", "Jane Doe"]}`.
 
-Consult the YAML documentation for more on what kind of data structures are possible to express.
+Consult the YAML documentation for more on what kind of data structures are possible to express. Note that for structured data types such as mappings, you need to indicate what they are marshaled to.
 
-When a type + value is given for a parameter or body (as above), the value is automatically marshaled to the given type (json in above example). If a parameter or body is given directly (no type+value syntax), a default must be given thus:
-
-    defaults:
-      structured_param_type: json structured_body_type: json
-
-The above API snippet would specify that whenever a structured parameter or body value is encountered (such as a container or mapping), it will be marshalled to json. Simple values (strings, numbers etc) are used as-is.
+Please see the docs on [structured parameter marshaling]() for details.

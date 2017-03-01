@@ -29,5 +29,5 @@ operations:
 Parameters could then be marshaled thus:
 
 ```python
->>> marshal_request_params(opspec, defaults):
+>>> marshal_request_params(api["operations"]["test"], api["defaults"]):
 ```

@@ -15,8 +15,8 @@ Composites are expressed simply using a 'composite' configuration key (rather th
                 value: deleteme
           - delete:
             request:
-            params:
-              name: $previous
+              params:
+                name: $previous
 
 So the composite simply defines regular API operations, plus regular label and description, and a new `manager` (a reference to a Python callable). 
 

@@ -1,19 +1,20 @@
 ## Specification example
 
-A composite is expressed simply as:
+Composites are expressed simply using a 'composite' configuration key (rather than 'operations'):
 
-    composite:
-      label: search_and_delete
-      description: search for records and delete them
-      manager: mypkg.mymodule:callable
-      operations:
-        - search:
-          request:
-            params:
-              property: name
-              value: deleteme
-        - delete:
-          request:
+    composites:
+      search_and_delete:
+        label: Search & delete
+        description: search for records and delete them
+        manager: mypkg.mymodule:callable
+        operations:
+          - search:
+            request:
+              params:
+                property: name
+                value: deleteme
+          - delete:
+            request:
             params:
               name: $previous
 

@@ -18,7 +18,7 @@ Composites are expressed simply using a 'composite' configuration key (rather th
               params:
                 name: $previous
 
-So the composite simply defines or refers to (using YAML anchors) regular API operations, plus regular label and description, and a new `manager` (a reference to a Python callable). Note that a composite can also be repeatable just the same as any operation by specifying a 'repeat' key.
+So the composite simply defines or refers to (using YAML anchors) regular API operations, plus regular label and description, and a new `manager` (a reference to a Python callable). Note that a composite can also be repeatable just the same as any operation by specifying a 'repeat' key. Individual operations that are part of a composite cannot be repeated.
 
 ## Composite context
 
